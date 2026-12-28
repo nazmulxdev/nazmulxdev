@@ -16,7 +16,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nazmulxdev&label=Profile+Views&color=00FFB2&style=flat-square)
 [![GitHub followers](https://img.shields.io/github/followers/nazmulxdev?label=Followers&style=flat-square&color=00FFB2)](https://github.com/nazmulxdev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00FFB2?style=flat-square&logo=vercel&logoColor=white)](https://nazmulxdev-13a14.web.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00FFB2?style=flat-square&logo=vercel&logoColor=white)](https://nazmulxdev.web.app/)
 [![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Hiring-brightgreen?style=flat-square&logo=handshake&logoColor=white)](https://linkedin.com/in/nazmulxdev)
 
 </div>
@@ -227,7 +227,7 @@ A robust full-stack building management platform — apartment listings, tenant 
 
 ---
 
-> 🔗 More projects on my [GitHub](https://github.com/nazmulxdev) and [Portfolio](https://nazmulxdev-13a14.web.app)
+> 🔗 More projects on my [GitHub](https://github.com/nazmulxdev) and [Portfolio](https://nazmulxdev.web.app/)
 
 ---
 
